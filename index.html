@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leonel Hernández - Traductor de Tecnología</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tailwind Config for Custom Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0f172a',    // Slate 900 (Confianza, Auditoría)
+                            card: '#1e293b',    // Slate 800
+                            teal: '#14b8a6',    // Teal 500 (Tecnología, IA)
+                            tealHover: '#0d9488',
+                            amber: '#f59e0b',   // Amber 500 (Humano, Mentoría)
+                            lightBg: '#f8fafc'  // Slate 50
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-brand-lightBg text-slate-800 antialiased min-h-screen">
+
+    <!-- HERO SECTION -->
+    <header class="bg-gradient-to-br from-brand-dark via-slate-900 to-brand-card text-white py-16 px-4 md:px-8 relative overflow-hidden">
+        <!-- Decorative subtle grid/lines representing systems -->
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#14b8a6_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        
+        <div class="max-w-5xl mx-auto relative z-10 flex flex-col md:flex-row items-center justify-between gap-8">
+            <div class="text-center md:text-left md:max-w-2xl">
+                <span class="inline-flex items-center gap-1.5 py-1.5 px-3 rounded-full text-xs font-semibold bg-brand-teal/20 text-brand-teal mb-4 uppercase tracking-wider">
+                    <i class="fa-solid rel fa-circle-nodes animate-pulse"></i> Experiencia Real en Sistemas y Procesos
+                </span>
+                <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-2">
+                    Leonel Hernández
+                </h1>
+                <p class="text-xl md:text-2xl text-brand-teal font-semibold mb-4">
+                    Auditor de Transformación Digital &amp; Traductor de Tecnología
+                </p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-3 mb-6 text-sm text-slate-300">
+                    <span class="bg-slate-800/80 px-3 py-1 rounded border border-slate-700/50"><i class="fa-solid fa-chart-line text-brand-teal mr-1"></i> Business Analyst</span>
+                    <span class="bg-slate-800/80 px-3 py-1 rounded border border-slate-700/50"><i class="fa-solid fa-clipboard-check text-brand-teal mr-1"></i> Auditor</span>
+                    <span class="bg-slate-800/80 px-3 py-1 rounded border border-slate-700/50"><i class="fa-solid fa-users-gear text-brand-teal mr-1"></i> Mentor de Cambio</span>
+                </div>
+                <p class="text-slate-300 italic text-base md:text-lg max-w-xl border-l-4 border-brand-amber pl-4 py-1">
+                    “Tecnología explicada para personas normales, por alguien que entiende tanto de negocios como de sistemas.”
+                </p>
+            </div>
+            
+            <!-- Avatar / Conceptual Badge representation -->
+            <div class="flex-shrink-0 relative">
+                <div class="w-40 h-40 md:w-48 md:h-48 rounded-2xl bg-gradient-to-tr from-brand-teal to-brand-amber p-1 shadow-2xl">
+                    <div class="w-full h-full bg-brand-dark rounded-2xl flex flex-col items-center justify-center p-6 text-center">
+                        <i class="fa-solid fa-brain-circuit text-brand-teal text-4xl mb-3"></i>
+                        <span class="text-xs uppercase text-slate-400 tracking-widest font-bold">Puente Digital</span>
+                        <p class="text-sm font-semibold mt-1 text-white leading-tight">Lógica Técnica + Sabiduría Humana</p>
+                    </div>
+                </div>
+                <!-- 20+ Years Badge overlay -->
+                <div class="absolute -bottom-3 -right-3 bg-brand-amber text-brand-dark font-extrabold px-3 py-2 rounded-xl text-xs shadow-lg uppercase tracking-wider flex flex-col items-center">
+                    <span>+20 AÑOS</span>
+                    <span class="text-[9px] font-bold opacity-80">Experiencia</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 py-12 space-y-16">
+
+        <!-- EL PROBLEMA VS LA SOLUCIÓN -->
+        <section class="grid md:grid-cols-2 gap-8 items-stretch">
+            <!-- El Problema -->
+            <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 rounded-xl bg-red-50 flex items-center justify-center text-red-500 text-xl font-bold">
+                            <i class="fa-solid fa-circle-exclamation"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-slate-900">¿El problema que resuelvo?</h2>
+                    </div>
+                    <p class="text-slate-600 mb-4 leading-relaxed">
+                        En Guatemala, las empresas están invirtiendo fuertemente en IA, sistemas nuevos, automatización y transformación digital...
+                    </p>
+                    <p class="text-slate-700 font-medium mb-6">
+                        Pero sus equipos y líderes <strong class="text-red-600 underline decoration-wavy decoration-1">no entienden realmente</strong> qué significa eso para su día a día.
+                    </p>
+                </div>
+                <div class="bg-red-50/50 rounded-xl p-4 border border-red-100 grid grid-cols-2 gap-3 text-xs text-red-800 font-medium">
+                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle-xmark text-red-500"></i> Resistencia al cambio</span>
+                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle-xmark text-red-500"></i> Proyectos fallidos</span>
+                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle-xmark text-red-500"></i> Dinero perdido</span>
+                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle-xmark text-red-500"></i> Frustración interna</span>
+                </div>
+            </div>
+
+            <!-- La Solución -->
+            <div class="bg-gradient-to-br from-brand-teal to-emerald-600 text-white rounded-2xl p-8 shadow-lg flex flex-col justify-between relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4 opacity-10">
+                    <i class="fa-solid fa-route text-9xl"></i>
+                </div>
+                <div class="relative z-10">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 rounded-xl bg-white/10 backdrop-blur-sm flex items-center justify-center text-white text-xl font-bold">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                        <h2 class="text-xl font-bold">Mi Solución</h2>
+                    </div>
+                    <p class="text-lg font-bold text-brand-dark bg-white/90 inline-block px-3 py-1 rounded mb-4">
+                        Soy el puente entre la tecnología y las personas.
+                    </p>
+                    <p class="text-teal-50 leading-relaxed text-sm md:text-base">
+                        Traduzco conceptos técnicos complejos a lenguaje claro, práctico y sin tecnicismos complejos. Así, los dueños de empresas, gerentes y equipos pueden tomar decisiones con total confianza y seguridad.
+                    </p>
+                </div>
+                <div class="mt-6 border-t border-white/20 pt-4 flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-teal-100">
+                    <i class="fa-solid fa-shield-halved text-brand-amber"></i> Auditoría Objetiva • Mentoría Humana
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICIOS PRINCIPALES -->
+        <section>
+            <div class="text-center max-w-xl mx-auto mb-10">
+                <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">Servicios Principales</h2>
+                <p class="text-slate-500 text-sm mt-2">Cómo ayudo a optimizar el rendimiento técnico y humano de tu negocio</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Servicio 1 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="w-10 h-10 rounded-lg bg-teal-50 flex items-center justify-center text-brand-teal mb-4 text-lg">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                        </div>
+                        <h3 class="text-base font-bold text-slate-900 mb-2">Talleres y Charlas Ejecutivas</h3>
+                        <p class="text-xs text-slate-500 mb-3">Capacitación práctica orientada al negocio real.</p>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            <strong>“IA para Negocios: Qué es realmente y cómo usarla sin que te timen”</strong>. Formato ejecutivo conciso de 2 a 4 horas.
+                        </p>
+                    </div>
+                    <div class="text-xs font-semibold text-brand-teal bg-teal-50/50 py-1.5 px-3 rounded text-center">
+                        <i class="fa-solid fa-clock mr-1"></i> Duración: 2 a 4 horas
+                    </div>
+                </div>
+
+                <!-- Servicio 2 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="w-10 h-10 rounded-lg bg-amber-50 flex items-center justify-center text-brand-amber mb-4 text-lg">
+                            <i class="fa-solid fa-route"></i>
+                        </div>
+                        <h3 class="text-base font-bold text-slate-900 mb-2">Acompañamiento en Transformación</h3>
+                        <p class="text-xs text-slate-500 mb-3">Gestión del cambio paso a paso.</p>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Explicación clara y aterrizada de los nuevos procesos y sistemas para garantizar la adopción y mitigar el rechazo natural al cambio.
+                        </p>
+                    </div>
+                    <div class="text-xs font-semibold text-brand-amber bg-amber-50/50 py-1.5 px-3 rounded text-center">
+                        <i class="fa-solid fa-people-carry-box mr-1"></i> Change Management Activo
+                    </div>
+                </div>
+
+                <!-- Servicio 3 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="w-10 h-10 rounded-lg bg-red-50 flex items-center justify-center text-red-500 mb-4 text-lg">
+                            <i class="fa-solid fa-magnifying-glass-chart"></i>
+                        </div>
+                        <h3 class="text-base font-bold text-slate-900 mb-2">Auditoría de Proyectos Tecnológicos</h3>
+                        <p class="text-xs text-slate-500 mb-3">Evaluación neutral y objetiva.</p>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Revisión e informe independiente de tus inversiones: ¿Esta tecnología de verdad resuelve un problema o solo la estás comprando por moda?
+                        </p>
+                    </div>
+                    <div class="text-xs font-semibold text-red-600 bg-red-50/50 py-1.5 px-3 rounded text-center">
+                        <i class="fa-solid fa-scale-balanced mr-1"></i> Visión Independiente y Crítica
+                    </div>
+                </div>
+
+                <!-- Servicio 4 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex flex-col justify-between md:col-span-1">
+                    <div>
+                        <div class="w-10 h-10 rounded-lg bg-slate-100 flex items-center justify-center text-slate-700 mb-4 text-lg">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+                        <h3 class="text-base font-bold text-slate-900 mb-2">Documentación y Manuales Claros</h3>
+                        <p class="text-xs text-slate-500 mb-3">Simplificación de procesos complejos.</p>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Creación de guías escritas, videos cortos estructurados y materiales didácticos pensados exclusivamente para usuarios que no son informáticos.
+                        </p>
+                    </div>
+                    <div class="text-xs font-semibold text-slate-600 bg-slate-100 py-1.5 px-3 rounded text-center">
+                        <i class="fa-solid fa-file-pdf mr-1"></i> Guías y Videos Didácticos
+                    </div>
+                </div>
+
+                <!-- Servicio 5 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex flex-col justify-between md:col-span-2">
+                    <div>
+                        <div class="w-10 h-10 rounded-lg bg-indigo-50 flex items-center justify-center text-indigo-500 mb-4 text-lg">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <h3 class="text-base font-bold text-slate-900 mb-2">Mentoría 1:1 para Dueños y Gerentes</h3>
+                        <p class="text-xs text-slate-500 mb-3">Soporte estratégico privado.</p>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Sesiones de asesoría personalizada para líderes que se sienten abrumados o perdidos con las oleadas de tecnología, facilitando la toma de decisiones estratégicas de alta dirección sin presiones de ventas.
+                        </p>
+                    </div>
+                    <div class="text-xs font-semibold text-indigo-600 bg-indigo-50 py-1.5 px-3 rounded text-center">
+                        <i class="fa-solid fa-user-tie mr-1"></i> Confidencial y Estratégico
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MI DIFERENCIADOR & VALOR -->
+        <section class="bg-brand-dark text-white rounded-3xl p-8 md:p-12 shadow-xl relative overflow-hidden">
+            <div class="absolute inset-0 opacity-5 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:24px_24px]"></div>
+            
+            <div class="relative z-10">
+                <div class="text-center max-w-xl mx-auto mb-10">
+                    <span class="text-brand-teal text-xs font-bold uppercase tracking-wider">¿Por qué trabajar conmigo?</span>
+                    <h2 class="text-3xl font-bold mt-2">Mi Diferenciador</h2>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Dif 1 -->
+                    <div class="bg-slate-800/60 p-5 rounded-xl border border-slate-700/50 hover:bg-slate-800 transition">
+                        <div class="text-brand-teal text-2xl mb-3"><i class="fa-solid fa-award"></i></div>
+                        <h4 class="font-bold text-sm mb-2">Trayectoria Sólida</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">
+                            Más de 20 años de experiencia real como Business Analyst y Auditor de Sistemas en diversos sectores.
+                        </p>
+                    </div>
+                    <!-- Dif 2 -->
+                    <div class="bg-slate-800/60 p-5 rounded-xl border border-slate-700/50 hover:bg-slate-800 transition">
+                        <div class="text-brand-amber text-2xl mb-3"><i class="fa-solid fa-eye"></i></div>
+                        <h4 class="font-bold text-sm mb-2">Visión de Rayos X</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">
+                            Capacidad analítica innata para ver el "panorama completo" del negocio de forma inmediata y diagnosticar la raíz.
+                        </p>
+                    </div>
+                    <!-- Dif 3 -->
+                    <div class="bg-slate-800/60 p-5 rounded-xl border border-slate-700/50 hover:bg-slate-800 transition">
+                        <div class="text-brand-teal text-2xl mb-3"><i class="fa-solid fa-heart-pulse"></i></div>
+                        <h4 class="font-bold text-sm mb-2">Honestidad y Calma</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">
+                            Explico sin prisas, con total transparencia, sin agendas comerciales y con un enfoque 100% didáctico.
+                        </p>
+                    </div>
+                    <!-- Dif 4 -->
+                    <div class="bg-slate-800/60 p-5 rounded-xl border border-slate-700/50 hover:bg-slate-800 transition">
+                        <div class="text-brand-amber text-2xl mb-3"><i class="fa-solid fa-scale-unbalanced-flip"></i></div>
+                        <h4 class="font-bold text-sm mb-2">Factor Humano</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">
+                            Combino la lógica técnica más rigurosa con la empatía y la sabiduría humana (aquello que la IA jamás podrá replicar).
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESULTADOS -->
+        <section class="text-center">
+            <h2 class="text-2xl font-bold text-slate-900 mb-8">Resultados que obtienen mis clientes</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center">
+                    <div class="w-12 h-12 rounded-full bg-teal-50 flex items-center justify-center text-brand-teal text-xl mb-3">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                    </div>
+                    <span class="font-bold text-slate-900 text-sm block mb-1">Cero miedos</span>
+                    <p class="text-slate-500 text-xs">Equipos que abrazan el cambio sin temor técnico.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center">
+                    <div class="w-12 h-12 rounded-full bg-emerald-50 flex items-center justify-center text-emerald-500 text-xl mb-3">
+                        <i class="fa-solid fa-gauge-high"></i>
+                    </div>
+                    <span class="font-bold text-slate-900 text-sm block mb-1">Agilidad directiva</span>
+                    <p class="text-slate-500 text-xs">Decisiones mucho más veloces y con certeza.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center">
+                    <div class="w-12 h-12 rounded-full bg-indigo-50 flex items-center justify-center text-indigo-500 text-xl mb-3">
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <span class="font-bold text-slate-900 text-sm block mb-1">Proyectos de éxito</span>
+                    <p class="text-slate-500 text-xs">Adopciones exitosas reduciendo la fricción humana.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center">
+                    <div class="w-12 h-12 rounded-full bg-brand-amber/10 flex items-center justify-center text-brand-amber text-xl mb-3">
+                        <i class="fa-solid fa-wallet"></i>
+                    </div>
+                    <span class="font-bold text-slate-900 text-sm block mb-1">Ahorro garantizado</span>
+                    <p class="text-slate-500 text-xs">Evita pagar de más por modas o herramientas inútiles.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CALL TO ACTION & CONTACT -->
+        <section class="bg-gradient-to-r from-teal-50 to-amber-50 rounded-3xl p-8 md:p-12 border border-brand-teal/20 flex flex-col items-center text-center">
+            <span class="text-brand-teal text-sm font-bold uppercase tracking-wider mb-2">Sesión Diagnóstica de Cortesía</span>
+            <h2 class="text-2xl md:text-3xl font-black text-brand-dark mb-4">
+                ¿Listo para entender realmente la tecnología que estás implementando?
+            </h2>
+            <p class="text-slate-600 max-w-xl text-sm md:text-base mb-8">
+                Hagamos una llamada rápida y evaluemos tus proyectos actuales sin compromisos comerciales.
+            </p>
+            
+            <div class="bg-brand-dark text-white rounded-2xl p-6 shadow-xl w-full max-w-2xl text-left grid md:grid-cols-2 gap-6 items-center">
+                <div>
+                    <span class="bg-brand-teal text-brand-dark text-xs font-bold py-1 px-2.5 rounded-full mb-3 inline-block">SÓLO ESTE MES</span>
+                    <h3 class="text-lg font-bold">Sesión Gratuita</h3>
+                    <p class="text-slate-400 text-xs mt-1">30 minutos de diagnóstico técnico-humano adaptado a tu organización.</p>
+                    <a href="mailto:leonelhernandezlh@gmail.com" class="inline-block mt-4 bg-brand-teal hover:bg-brand-tealHover text-brand-dark text-xs font-extrabold px-5 py-2.5 rounded-lg transition-colors shadow">
+                        <i class="fa-regular fa-calendar-check mr-2"></i>Agendar por Correo
+                    </a>
+                </div>
+                <div class="border-t md:border-t-0 md:border-l border-slate-700 pt-4 md:pt-0 md:pl-6 space-y-3 text-xs md:text-sm">
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-lg bg-slate-800 flex items-center justify-center text-brand-teal flex-shrink-0">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <span class="text-slate-400 block text-[10px] uppercase">Teléfono</span>
+                            <a href="tel:+50240120983" class="font-bold hover:text-brand-teal text-white transition-colors">40120983 (Guatemala)</a>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-lg bg-slate-800 flex items-center justify-center text-brand-teal flex-shrink-0">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <span class="text-slate-400 block text-[10px] uppercase">Correo Electrónico</span>
+                            <a href="mailto:leonelhernandezlh@gmail.com" class="font-bold hover:text-brand-teal text-white transition-colors">leonelhernandezlh@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-lg bg-slate-800 flex items-center justify-center text-brand-teal flex-shrink-0">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </div>
+                        <div>
+                            <span class="text-slate-400 block text-[10px] uppercase">LinkedIn</span>
+                            <a href="https://linkedin.com/in/leonel-hernandez-marroquin-465b60b3" target="_blank" class="font-bold hover:text-brand-teal text-white transition-colors underline truncate max-w-[180px] block">Perfil Profesional</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-brand-dark text-slate-500 py-8 text-center text-xs border-t border-slate-800">
+        <p>© 2026 Leonel Hernández. Auditoría de Transformación Digital &amp; Gestión del Cambio.</p>
+        <p class="mt-1">Guatemala • Tecnología con sentido humano.</p>
+    </footer>
+
+</body>
+</html>
